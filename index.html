@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Table Reservation</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Fine Dine</h1>
+        <p>Food exceptionally fine to dine for</p>
+    </header>
+
+    <main>
+        <section>
+
+            <h2>Table Reservation</h2>
+            <p> Fill out the the following details to reserve a table. Up to 10 guests are allowed to reserve a single table.</p>
+
+            <form id="resForm" novalidate>
+
+                <div>
+                    <label for="name">Customer Name</label>
+                    <input type="text" id="name"
+                        placeholder="Enter here" required>
+                </div>
+
+                <div>
+                    <label for="email">Email</label>
+                    <input type="email" id="email"
+                        placeholder="Enter here" required>
+                </div>
+
+                <div>
+                    <label for="date">Reservation Date</label>
+                    <input type="date" id="date" required>
+                </div>
+
+                <div>
+                    <label for="time">Reservation Time</label>
+                    <select id="time" required>
+                        <option value="">Select here</option>
+                        <option value="9:00 AM">9:00 AM</option>
+                        <option value="10:00 AM">10:00 AM</option>
+                        <option value="11:00 AM">11:00 AM</option>
+                        <option value="12:00 PM">12:00 PM</option>
+                        <option value="1:00 PM">1:00 PM</option>
+                        <option value="2:00 PM">2:00 PM</option>
+                        <option value="3:00 PM">3:00 PM</option>
+                        <option value="4:00 PM">4:00 PM</option>
+                        <option value="5:00 PM">5:00 PM</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="guests">Number of Guests</label>
+                    <input type="number" id="guests"
+                        min="1" max="10"
+                        placeholder="Enter number here" required>
+                </div>
+
+                <button type="submit">Submit to reserve</button>
+
+            </form>
+
+            <div id="reserved" aria-live="polite"></div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Fine Dine. All rights reserved.</p>
+    </footer>
+</body>
+</html>
